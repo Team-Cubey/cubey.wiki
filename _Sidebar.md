@@ -4,4 +4,4 @@
 
 ### CLF
 * [How to create a level](https://github.com/Team-Cubey/cubey/wiki/Creating-a-Level)
-![](https://upload.hubza.co.uk/i/firefox_b0u0Pu6zI6_2020-November-04.png)
+![](https://upload.hubza.co.uk/i/firefox_ugLNWW0ecH_2020-November-04.png)
