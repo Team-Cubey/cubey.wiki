@@ -55,3 +55,4 @@ In the bottom right is a *Load Level* dialog. Click 'Open Level' and select your
 ## Optimization
 At points, when your making a large level, it can lag out the game. In these cases, you want to use No Collision floor blocks. You'll see these in the guidelines document. You want to place these in places that the player can never get to, like inside walls.
 ![](https://upload.hubza.co.uk/i/PaintDotNet_Pym5cZ9qDQ_2020-November-04.png)
+(in this image, you will see slightly blue blocks. these are evilcube reverser floor blocks.)
