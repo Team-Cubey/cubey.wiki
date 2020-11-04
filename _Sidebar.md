@@ -1,3 +1,4 @@
+![](https://upload.hubza.co.uk/i/feature-graphic.png)
 ### Wiki & Documentation
 * [Home](https://github.com/Team-Cubey/cubey/wiki)
 
